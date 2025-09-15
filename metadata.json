@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Mosquito Detection Dashboard",
+  "description": "A real-time dashboard to monitor environmental data (temperature and humidity) and detect different types of mosquitoes using a machine learning model that analyzes audio.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
